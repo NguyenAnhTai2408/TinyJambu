@@ -1,0 +1,126 @@
+OpenROAD 41a51eaf4ca2171c92ff38afb91eb37bbd3f36da 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO]: Reading ODB at '/openlane/designs/tinyjambu_top/runs/RUN_2026.07.20_15.53.40/results/floorplan/tinyjambu_top.odb'…
+define_corners Typical
+read_liberty -corner Typical /home/hp_omen_16/.volare/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Using 1e-12 for capacitance...
+Using 1e+03 for resistance...
+Using 1e-09 for time...
+Using 1e+00 for voltage...
+Using 1e-03 for current...
+Using 1e-09 for power...
+Using 1e-06 for distance...
+Reading design constraints file at '/openlane/designs/tinyjambu_top/runs/RUN_2026.07.20_15.53.40/tmp/floorplan/4-initial_fp.sdc'…
+[INFO]: Setting RC values...
+[INFO]: Setting signal min routing layer to: met1 and clock min routing layer to met3. 
+[INFO]: Setting signal max routing layer to: met5 and clock max routing layer to met5. 
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: 460 2720
+[INFO GPL-0004] CoreAreaLxLy: 5520 10880
+[INFO GPL-0005] CoreAreaUxUy: 218040 223040
+[INFO GPL-0006] NumInstances: 2161
+[INFO GPL-0007] NumPlaceInstances: 1365
+[INFO GPL-0008] NumFixedInstances: 796
+[INFO GPL-0009] NumDummyInstances: 0
+[INFO GPL-0010] NumNets: 1537
+[INFO GPL-0011] NumPins: 6005
+[INFO GPL-0012] DieAreaLxLy: 0 0
+[INFO GPL-0013] DieAreaUxUy: 223665 234385
+[INFO GPL-0014] CoreAreaLxLy: 5520 10880
+[INFO GPL-0015] CoreAreaUxUy: 218040 223040
+[INFO GPL-0016] CoreArea: 45088243200
+[INFO GPL-0017] NonPlaceInstsArea: 1386329600
+[INFO GPL-0018] PlaceInstsArea: 20344512000
+[INFO GPL-0019] Util(%): 46.55
+[INFO GPL-0020] StdInstsArea: 20344512000
+[INFO GPL-0021] MacroInstsArea: 0
+[InitialPlace]  Iter: 1 CG residual: 0.00000011 HPWL: 75354575
+[InitialPlace]  Iter: 2 CG residual: 0.00000195 HPWL: 60606937
+[InitialPlace]  Iter: 3 CG residual: 0.00000120 HPWL: 60442421
+[InitialPlace]  Iter: 4 CG residual: 0.00000185 HPWL: 60329509
+[InitialPlace]  Iter: 5 CG residual: 0.00000267 HPWL: 60072335
+[INFO GPL-0031] FillerInit: NumGCells: 1614
+[INFO GPL-0032] FillerInit: NumGNets: 1537
+[INFO GPL-0033] FillerInit: NumGPins: 6005
+[INFO GPL-0023] TargetDensity: 0.55
+[INFO GPL-0024] AveragePlaceInstArea: 14904404
+[INFO GPL-0025] IdealBinArea: 27098916
+[INFO GPL-0026] IdealBinCnt: 1663
+[INFO GPL-0027] TotalBinArea: 45088243200
+[INFO GPL-0028] BinCnt: 32 32
+[INFO GPL-0029] BinSize: 6642 6630
+[INFO GPL-0030] NumBins: 1024
+[NesterovSolve] Iter: 1 overflow: 0.736327 HPWL: 60235535
+[INFO GPL-0100] worst slack 5.29e-09
+[INFO GPL-0103] Weighted 153 nets.
+[INFO GPL-0100] worst slack 5.64e-09
+[INFO GPL-0103] Weighted 153 nets.
+[NesterovSolve] Snapshot saved at iter = 3
+[NesterovSolve] Iter: 10 overflow: 0.528023 HPWL: 54981140
+[NesterovSolve] Iter: 20 overflow: 0.5144 HPWL: 53765918
+[NesterovSolve] Iter: 30 overflow: 0.509383 HPWL: 53494250
+[NesterovSolve] Iter: 40 overflow: 0.507879 HPWL: 53439541
+[NesterovSolve] Iter: 50 overflow: 0.510313 HPWL: 53483571
+[NesterovSolve] Iter: 60 overflow: 0.510446 HPWL: 53510037
+[NesterovSolve] Iter: 70 overflow: 0.508281 HPWL: 53431231
+[NesterovSolve] Iter: 80 overflow: 0.507691 HPWL: 53379315
+[NesterovSolve] Iter: 90 overflow: 0.507685 HPWL: 53386010
+[NesterovSolve] Iter: 100 overflow: 0.507856 HPWL: 53398625
+[NesterovSolve] Iter: 110 overflow: 0.507784 HPWL: 53415408
+[NesterovSolve] Iter: 120 overflow: 0.507118 HPWL: 53417967
+[NesterovSolve] Iter: 130 overflow: 0.50641 HPWL: 53418197
+[NesterovSolve] Iter: 140 overflow: 0.505132 HPWL: 53432424
+[NesterovSolve] Iter: 150 overflow: 0.502571 HPWL: 53427858
+[NesterovSolve] Iter: 160 overflow: 0.498201 HPWL: 53409538
+[NesterovSolve] Iter: 170 overflow: 0.490526 HPWL: 53366662
+[INFO GPL-0100] worst slack 5.77e-09
+[INFO GPL-0103] Weighted 153 nets.
+[NesterovSolve] Iter: 180 overflow: 0.47954 HPWL: 53221606
+[NesterovSolve] Iter: 190 overflow: 0.464586 HPWL: 53167834
+[NesterovSolve] Iter: 200 overflow: 0.453104 HPWL: 53199765
+[NesterovSolve] Iter: 210 overflow: 0.428958 HPWL: 53253586
+[NesterovSolve] Iter: 220 overflow: 0.399504 HPWL: 53298661
+[NesterovSolve] Iter: 230 overflow: 0.364056 HPWL: 53351154
+[NesterovSolve] Iter: 240 overflow: 0.329814 HPWL: 53454089
+[NesterovSolve] Iter: 250 overflow: 0.30144 HPWL: 53450045
+[INFO GPL-0100] worst slack 5.95e-09
+[INFO GPL-0103] Weighted 152 nets.
+[NesterovSolve] Iter: 260 overflow: 0.273939 HPWL: 53571059
+[NesterovSolve] Iter: 270 overflow: 0.246988 HPWL: 53661761
+[NesterovSolve] Iter: 280 overflow: 0.227164 HPWL: 53731525
+[NesterovSolve] Iter: 290 overflow: 0.205242 HPWL: 53773795
+[INFO GPL-0100] worst slack 5.76e-09
+[INFO GPL-0103] Weighted 153 nets.
+[INFO GPL-0075] Routability numCall: 1 inflationIterCnt: 1 bloatIterCnt: 0
+[INFO GPL-0036] TileLxLy: 0 0
+[INFO GPL-0037] TileSize: 6900 6900
+[INFO GPL-0038] TileCnt: 32 33
+[INFO GPL-0039] numRoutingLayers: 6
+[INFO GPL-0040] NumTiles: 1056
+[INFO GPL-0063] TotalRouteOverflowH2: 0.20000004768371582
+[INFO GPL-0064] TotalRouteOverflowV2: 0.0
+[INFO GPL-0065] OverflowTileCnt2: 2
+[INFO GPL-0066] 0.5%RC: 1.014285717691694
+[INFO GPL-0067] 1.0%RC: 1.007142858845847
+[INFO GPL-0068] 2.0%RC: 1.0035714294229234
+[INFO GPL-0069] 5.0%RC: 0.9932142840964454
+[INFO GPL-0070] 0.5rcK: 1.0
+[INFO GPL-0071] 1.0rcK: 1.0
+[INFO GPL-0072] 2.0rcK: 0.0
+[INFO GPL-0073] 5.0rcK: 0.0
+[INFO GPL-0074] FinalRC: 1.0107143
+[NesterovSolve] Iter: 300 overflow: 0.183192 HPWL: 53777748
+[NesterovSolve] Iter: 310 overflow: 0.161728 HPWL: 53791782
+[INFO GPL-0100] worst slack 5.8e-09
+[INFO GPL-0103] Weighted 153 nets.
+[NesterovSolve] Iter: 320 overflow: 0.141901 HPWL: 53746353
+[NesterovSolve] Iter: 330 overflow: 0.121552 HPWL: 53726549
+[NesterovSolve] Iter: 340 overflow: 0.107457 HPWL: 53739591
+[NesterovSolve] Finished with Overflow: 0.099171
+Setting global connections for newly added cells…
+Writing OpenROAD database to '/openlane/designs/tinyjambu_top/runs/RUN_2026.07.20_15.53.40/tmp/placement/8-global.odb'…
+Writing netlist to '/openlane/designs/tinyjambu_top/runs/RUN_2026.07.20_15.53.40/tmp/placement/8-global.nl.v'…
+Writing powered netlist to '/openlane/designs/tinyjambu_top/runs/RUN_2026.07.20_15.53.40/tmp/placement/8-global.pnl.v'…
+Writing layout to '/openlane/designs/tinyjambu_top/runs/RUN_2026.07.20_15.53.40/tmp/placement/8-global.def'…
+Writing SDF to '/openlane/designs/tinyjambu_top/runs/RUN_2026.07.20_15.53.40/results/synthesis/tinyjambu_top.sdf'…

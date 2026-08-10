@@ -1,0 +1,46 @@
+[ERROR]: during executing openroad script /openlane/scripts/openroad/floorplan.tcl
+[ERROR]: Log: designs/tinyjambu_top/runs/RUN_2026.07.20_15.53.40/logs/floorplan/1-initial_fp.log
+[ERROR]: Last 10 lines:
+Using 1e-09 for power...
+Using 1e-06 for distance...
+[INFO ODB-0222] Reading LEF file: /openlane/designs/tinyjambu_top/runs/RUN_2026.07.20_15.53.40/tmp/merged.nom.lef
+[INFO ODB-0223]     Created 14 technology layers
+[INFO ODB-0224]     Created 25 technology vias
+[INFO ODB-0225]     Created 441 library cells
+[INFO ODB-0226] Finished LEF file:  /openlane/designs/tinyjambu_top/runs/RUN_2026.07.20_15.53.40/tmp/merged.nom.lef
+Reading netlist '0'…
+cannot read file 0.
+child process exited abnormally
+
+[ERROR]: Creating issue reproducible...
+[ERROR]: Failed to package reproducible.
+[ERROR]: during executing sta script /openlane/scripts/openroad/sta/multi_corner.tcl
+[ERROR]: Log: designs/tinyjambu_top/runs/RUN_2026.07.20_15.53.40/logs/synthesis/3-sta.log
+[ERROR]: Last 10 lines:
+worst slack 1.41
+
+===========================================================================
+report_worst_slack -min (Hold)
+============================================================================
+worst slack 0.19
+summary_report_end
+Writing OpenROAD database to '/openlane/designs/tinyjambu_top/runs/RUN_2026.07.20_15.53.40/tmp/floorplan/1-initial_fp.odb'…
+Error: multi_corner.tcl, 182 invalid command name "write_db"
+child process exited abnormally
+
+[ERROR]: Creating issue reproducible...
+[ERROR]: during executing magic script /openlane/scripts/magic/wrapper.tcl
+[ERROR]: Log: designs/tinyjambu_top/runs/RUN_2026.07.20_15.53.40/logs/signoff/25-drc.log
+[ERROR]: Last 10 lines:
+Sourcing design .magicrc for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading sky130A Device Generator Menu ...
+Using technology "sky130A", version 1.0.493-0-g0fe599b
+Error: can't read "::env(CURRENT_GDS)": no such variable
+child process exited abnormally
+
+[ERROR]: Creating issue reproducible...
